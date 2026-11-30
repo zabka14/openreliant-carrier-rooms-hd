@@ -1,0 +1,9 @@
+HD Rooms, by Zabk
+
+The movies of the Reliant's and the Yamato's rooms, and the crew drawn over them, upscaled from
+StarLancer's own to 1280x960 with Real-ESRGAN (BSD 3-Clause, https://github.com/xinntao/Real-ESRGAN)
+and waifu2x (MIT, https://github.com/nihui/waifu2x-ncnn-vulkan).
+
+StarLancer's movies and pictures, which these are made from, remain with their rights holders. This
+mod grants no rights on their behalf. It is independent fan work for StarLancer, compatible with
+OpenReliant.
